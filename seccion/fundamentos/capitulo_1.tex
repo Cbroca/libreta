@@ -1,0 +1,121 @@
+\chapter{Fundamentos de Bases de Datos}
+\section{¿Qué es una Base de Datos?}
+
+Una Base de Datos (BD) es un sistema diseñador para representar, organizarm relacionar, proteger y consultar información del mundo real de manera eficiente.
+No solo es algo para guardar datos. Es un sistema que te  permite:
+
+\begin{itemize}
+    \item encontrar datos rápido,
+    \item evitar errores,
+    \item conectar informacion,
+    \item y permitir que muchas personas trabaje al mismo tiempo.
+\end{itemize}
+
+\large \textbf{Ejemplo}\\
+Una escuela contiene:
+\begin{itemize}
+    \item alumnos
+    \item maestros
+    \item materias
+    \item grupos
+    \item calificaciones
+\end{itemize}
+
+\large \textbf{Sin BD}\\
+Ahora piensa, si no tienes una BD toda la información la guardarias en 
+\begin{itemize}
+    \item en hojas,
+    \item excel,
+    \item documentos,
+\end{itemize}
+
+Pero esto te podria generar problemas:
+\begin{itemize}
+    \item informacion duplicada,
+    \item errores,
+    \item dificil de buscar,
+    \item datos inconsistentes.
+\end{itemize}
+
+
+\large \textbf{Con BD}\\
+Al estar todo conectado, uno puede hacer cosas como:\\
+Un alumno
+\begin{itemize}
+    \item pertenece a grupos,
+    \item tiene materias,
+    \item tiene calificaciones.
+\end{itemize}
+
+\parrafo{ \noindent Y todo eso se puede consultar de manera rapida y eficiente.}
+
+Una BD no es una carpeta que almacena archivos.
+Una BD  es una entidad que:
+
+\begin{itemize}
+    \item entiende relaciones,
+    \item puede buscar,
+    \item validar,
+    \item conectar,
+    \item mantiene consistencia,
+    \item permite cambios,
+    \item optimizar.
+\end{itemize}
+
+
+\subsection{Datos estructurados vs no estructurador}
+
+\subsubsection{Datos Estructurados}
+
+\parrafo{Los datos estructurados tienen la siguiente forma:}
+\begin{center} 
+    \begin{tabular}{|l|c|r|}
+  \hline
+  \textbf{id} & \textbf{nombre} & \textbf{edad} \\
+  \hline
+  1 & ana & 20 \\
+  2 & lucifer & 27 \\
+  3 & zeus & 18 \\
+  \hline
+\end{tabular}
+\end{center}
+
+\parrafo{\noindent Las BD estructuradas tienen muchas ventajas como lo son:}
+
+\begin{itemize}
+    \item búsquedas rápidas,
+    \item validaciones,
+    \item análisis,
+    \item orden,
+    \item consistencia.
+\end{itemize}
+
+\parrafo{\noindent Sin embargo igual contiene la desventaja de ser menos flexible. Esto significa que es muy difícil, costosa o lenta de modificar una vez que ya está creada y en funcionamiento. Modificaciones como cambiar el tipo de dato de una variable puede generar problemas como  perdida de datos, perdida de precisión metemática o errores de incompatibilidad.} 
+
+\subsubsection{Datos No Estructurados}
+\parrafo{Los sistemas de base de datos no estructurados son sistemas de almacenamiento diseñados para guardar informacionq ue nitene un formato fijo.No tienen tablas, ni filas, ni columnas. Algunos ejemplos son:}
+
+\begin{itemize}
+    \item fotos,
+    \item videos,
+    \item audio,
+    \item PDFs,
+    \item mensajes libres.
+\end{itemize}
+
+\parrafo{Estos sistemas guardan informacion mediante modelos dependiendo de la necesidad. Algunos modelos son:}
+
+\begin{itemize}
+    \item Orientados a Documentos: Gaurdan informacion en archivos tipo JSON.
+    \item Clave-Valor: Es como in diccionario gigante, guardas un dato y le pones una etiqueta unica para buscarlo rapido.
+    \item Orientadas a Grafos: Ideales para redes sociales donde lo importate son las conexiones entre nodos. 
+\end{itemize}
+
+\parrafo{\textbf{Ventajas:}}
+
+\begin{itemize}
+    \item Flexibilidad Absoluta: Puedes crear entidades y agregarle cosas cuando quieras o eliminarlas cuando quieras. Ejemplo: crear un usuario con su nombre y correo y al dia siguiente agregarle su lista de videojuegos favorita.
+    \item Escalabilidad Horizontal: Están hechas para "big data". Si te quedas sin espacio no necesitas comprar una computadora mas potente; simplemente conectas otra computadorea al sistema y la base de datos reparte el trabajo sola. 
+    \item Velocidad de Lectura: Al no tener que hacer cruces complejos entre muchas tablas (como los JOINS de SQL), buscar un dato suele ser increiblemente rápido. 
+\end{itemize}
+
