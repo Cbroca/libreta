@@ -1,7 +1,6 @@
-\chapter{Fundamentos de Bases de Datos}
 \section{¿Qué es una Base de Datos?}
 
-Una Base de Datos (BD) es un sistema diseñador para representar, organizarm relacionar, proteger y consultar información del mundo real de manera eficiente.
+Una Base de Datos (BD) es un sistema diseñador para representar, organizarm relacionar, proteger y consultar información del mundo real de manera eficiente. Los programas que se encargan de las bases de datos se llaman Sistema de Gestión de Bases de Datos(SGBD).
 No solo es algo para guardar datos. Es un sistema que te  permite:
 
 \begin{itemize}
@@ -93,7 +92,7 @@ Una BD  es una entidad que:
 \parrafo{\noindent Sin embargo igual contiene la desventaja de ser menos flexible. Esto significa que es muy difícil, costosa o lenta de modificar una vez que ya está creada y en funcionamiento. Modificaciones como cambiar el tipo de dato de una variable puede generar problemas como  perdida de datos, perdida de precisión metemática o errores de incompatibilidad.} 
 
 \subsubsection{Datos No Estructurados}
-\parrafo{Los sistemas de base de datos no estructurados son sistemas de almacenamiento diseñados para guardar informacionq ue nitene un formato fijo.No tienen tablas, ni filas, ni columnas. Algunos ejemplos son:}
+\parrafo{Los sistemas de base de datos no estructurados son sistemas de almacenamiento diseñados para guardar informacion que contiene un formato fijo. No tienen tablas, ni filas, ni columnas. Algunos ejemplos son:}
 
 \begin{itemize}
     \item fotos,
@@ -119,3 +118,45 @@ Una BD  es una entidad que:
     \item Velocidad de Lectura: Al no tener que hacer cruces complejos entre muchas tablas (como los JOINS de SQL), buscar un dato suele ser increiblemente rápido. 
 \end{itemize}
 
+
+\parrafo{\textbf{Desventajas:}}
+
+\begin{itemize}
+    \item Falta de consistecia: las BDD no estructuradas no guardan la información en una base central sino que estan replicada en varios servidores, esto ocaciona que si alguien actualiza algo pueda llegar a tardar unos segundo en actulizarse en el resto de servidores.
+    \item Soporte limitado o nulo para transacciones complejas: Le cuesta manejar relaciones complejas donde todo debe de cuadrar perfctamente. 
+    \item Duplicación de datos: al no existir el concepto de "normalizción" las actualizaciones son mas difiles de hacer.
+    \item Consultas más coplejas y menos estandarizadas: cada sistema de gestion de bases de datos no estructurada tiene su propia sintaxis y lógica de consulta. Mientras que las estruturadas se rigen principalmente por el lenguaje de cosulta SQL.
+    \item Madurez del sistema y herramientas: los sistemas no estructurados son muy moderos y los sistemas mas viejos soportan estas nuevas tecnologias y adaptarlas suele agregar capaz de complejidad extra o configuraciones complejas.
+\end{itemize}
+
+\subsection{Concepto: Entidades}
+
+\parrafo{Una entidad es el equivalente a un objeto, concepto, lugar persona del mundo real sobre la cual queremos almacenar  informació.}
+
+\parrafo{Para poder entenderlo mejor es más sencillo entenderlo como un sustantivo. Ejemplo: Al diseñar un sistema para una una universidad podemos encontrar;}
+
+\begin{itemize}
+    \item Personas: alumno, trabajadores 
+    \item Objetos físicos: inventario, vehículo
+    \item Conceptos abstractos: clases, materias, calificaciones
+    \item Lugares: salon, cancha, auditorio
+\end{itemize}
+
+\parrafo{Cada entidad contiene \textbf{atributos}, que son las caracteristicas que contienen las entidades. Por ejemplo, un alumno tiene:}
+\begin{itemize}
+    \item Nombre
+    \item Edad
+\end{itemize}
+
+\parrafo{Las entidades se ven reflejadas en un SGBD como una tabla. A la información que se guarda en la tabla se le conoce como \textbf{registro}. Ejemplo:}
+
+\begin{center}
+    \begin{tabular}{|c|c|}
+    \hline
+        \multicolumn{2}{|c|}{\textbf{Alumnos}} \\ 
+    \hline
+
+    \textbf{Nombre} & \textbf{Edad} \\ \hline
+        Robinson Cruso & 23 \\ \hline
+    \end{tabular}
+\end{center}
